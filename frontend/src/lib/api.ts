@@ -1,6 +1,12 @@
 const RAW_API_URL = (import.meta.env.VITE_API_URL || "").trim().replace(/\/$/, "");
+const NORMALIZED_HOST =
+  RAW_API_URL && !RAW_API_URL.includes(".") && !RAW_API_URL.includes("localhost")
+    ? `${RAW_API_URL}.onrender.com`
+    : RAW_API_URL;
 const API_BASE =
-  RAW_API_URL && !/^https?:\/\//i.test(RAW_API_URL) ? `https://${RAW_API_URL}` : RAW_API_URL;
+  NORMALIZED_HOST && !/^https?:\/\//i.test(NORMALIZED_HOST)
+    ? `https://${NORMALIZED_HOST}`
+    : NORMALIZED_HOST;
 
 export class ApiError extends Error {
   status: number;
