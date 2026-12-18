@@ -1,4 +1,6 @@
-const API_BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const RAW_API_URL = (import.meta.env.VITE_API_URL || "").trim().replace(/\/$/, "");
+const API_BASE =
+  RAW_API_URL && !/^https?:\/\//i.test(RAW_API_URL) ? `https://${RAW_API_URL}` : RAW_API_URL;
 
 export class ApiError extends Error {
   status: number;
