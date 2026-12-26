@@ -13,10 +13,6 @@ A 3D interactive learning observatory uniting **constellation skill tracks, live
 [![Frontend](https://img.shields.io/badge/React%2018-TypeScript%20%2B%20Vite-38BDF8?style=for-the-badge&logo=react&logoColor=white)](#tech-stack)
 [![Backend](https://img.shields.io/badge/FastAPI-SQLAlchemy%20%2B%20JWT-F59E0B?style=for-the-badge&logo=fastapi&logoColor=white)](#tech-stack)
 
-<br />
-
-**[🌐 Launch ASTRALENS](https://astralens-ap.onrender.com)** &nbsp;·&nbsp; **[✨ Features](#-key-features)** &nbsp;·&nbsp; **[🔑 Demo Accounts](#-demo-credentials)** &nbsp;·&nbsp; **[🚀 Local Setup](#-local-setup)** &nbsp;·&nbsp; **[🎤 About the Author](#-behind-the-build--the-author)**
-
 </div>
 
 ---
@@ -25,10 +21,9 @@ A 3D interactive learning observatory uniting **constellation skill tracks, live
 
 | Resource | Link |
 | :--- | :--- |
-| **Live Web Platform** | **https://astralens-ap.onrender.com** |
-| **Public Certificate Verification** | **https://astralens-ap.onrender.com/verify/AST-2026-STAR01** |
-| **Backend API & Swagger Docs** | https://astralens-api.onrender.com/docs |
-| **GitHub Repository** | https://github.com/Naina137/astralens |
+| **Live App (Render)** | [https://astralens-ap.onrender.com](https://astralens-ap.onrender.com) |
+| **Certificate Verification** | [https://astralens-ap.onrender.com/verify/AST-2026-STAR01](https://astralens-ap.onrender.com/verify/AST-2026-STAR01) |
+| **GitHub Repository** | [https://github.com/Naina137/astralens](https://github.com/Naina137/astralens) |
 
 ---
 
